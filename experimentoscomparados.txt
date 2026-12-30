@@ -1,0 +1,12 @@
+ "output_dir": "outputs",
+  "seed": 42,
+  "img_size": 160,
+  "val_split": 0.2,
+  "batch_size": 64,
+  "num_workers": 2,
+  "epochs_head": 3,
+  "epochs_finetune": 8,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0003,
+  "label_smoothing": 0.1
+  Acurácia no seg_test: 0.9440

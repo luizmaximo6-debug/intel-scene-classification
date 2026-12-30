@@ -1,0 +1,11 @@
+{
+  "seeds": 3,
+  "experimentos": [
+    {"nome": "lr1e4",   "set": {"lr_finetune": 0.0001}},
+    {"nome": "lr1e3",   "set": {"lr_finetune": 0.001}},
+    {"nome": "ls0",     "set": {"label_smoothing": 0.0}},
+    {"nome": "semaug",  "set": {"augment": false}},
+    {"nome": "ep15",    "set": {"epochs_finetune": 15}},
+    {"nome": "img224",  "set": {"img_size": 224}}
+  ]
+}

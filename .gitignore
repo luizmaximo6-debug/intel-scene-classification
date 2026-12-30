@@ -1,0 +1,6 @@
+archive/
+*.pt
+__pycache__/
+config.json
+config.backup.json
+submission.csv

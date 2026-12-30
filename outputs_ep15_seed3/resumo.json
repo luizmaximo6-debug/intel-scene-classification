@@ -1,0 +1,8 @@
+{
+  "tempo_treino_total_s": 218.0,
+  "epoca_media_s": 10.0,
+  "melhor_epoca": "ajuste fino 13",
+  "melhor_acc_val": 0.9387,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "torch": "2.14.1+cu126"
+}

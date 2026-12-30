@@ -1,0 +1,12 @@
+nome,mudanca,n_seeds,acc_val_media,acc_val_std,acc_val_min,acc_val_max,dif_vs_base,ic95_baixo,ic95_alto,veredito,acc_teste_media,treino_s_medio
+base,base,5,93.836,0.276,93.59,94.23,,,,,,135.8
+demoC_30ep_aug,"label_smoothing=0.0, epochs_finetune=30",1,93.44,,93.44,93.44,-0.396,-1.234,0.442,empate,94.23,363.5
+demoC_30ep_noaug,"label_smoothing=0.0, augment=False, epochs_finetune=30",1,93.3,,93.3,93.3,-0.536,-1.374,0.302,empate,93.63,359.6
+demo_sem_augment,label_smoothing=0.0,1,93.37,,93.37,93.37,-0.466,-1.304,0.372,empate,94.23,141.0
+ep15,epochs_finetune=15,3,93.753,0.126,93.62,93.87,-0.083,-0.698,0.533,empate,,217.5
+exp04,–,1,93.84,,93.84,93.84,0.004,-0.834,0.842,empate,94.83,133.2
+img224,img_size=224,3,94.097,0.16,93.94,94.26,0.261,-0.402,0.924,empate,,225.0
+lr1e3,lr_finetune=0.001,3,93.453,0.023,93.44,93.48,-0.383,-0.916,0.151,empate,,145.6
+lr1e4,lr_finetune=0.0001,3,93.99,0.141,93.84,94.12,0.154,-0.482,0.79,empate,,141.5
+ls0,label_smoothing=0.0,3,93.43,0.056,93.37,93.48,-0.406,-0.954,0.142,empate,,140.5
+semaug,augment=False,3,93.98,0.07,93.91,94.05,0.144,-0.414,0.702,empate,,137.4

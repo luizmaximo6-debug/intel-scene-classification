@@ -1,0 +1,18 @@
+{
+  "data_dir": "C:/Users/luiz_/OneDrive/\u00c1rea de Trabalho/Kaggle-desafio/archive/seg_train/seg_train",
+  "seg_test_dir": "C:/Users/luiz_/OneDrive/\u00c1rea de Trabalho/Kaggle-desafio/archive/seg_test/seg_test",
+  "test_dir": "C:/Users/luiz_/OneDrive/\u00c1rea de Trabalho/Kaggle-desafio/archive/seg_pred/seg_pred",
+  "output_dir": "outputs_ls0_seed3",
+  "seed": 3,
+  "img_size": 160,
+  "val_split": 0.2,
+  "batch_size": 64,
+  "num_workers": 4,
+  "epochs_head": 3,
+  "epochs_finetune": 8,
+  "lr_head": 0.001,
+  "lr_finetune": 0.0003,
+  "label_smoothing": 0.0,
+  "augment": true,
+  "split_seed": 42
+}

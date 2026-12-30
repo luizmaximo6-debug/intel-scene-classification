@@ -1,0 +1,6 @@
+{
+  "acc_seg_test_tta": 0.9447,
+  "modelo_puro_img_por_s": 4807.7,
+  "tempo_seg_test_s": 20.7,
+  "n_seg_test": 3000
+}
